@@ -6,7 +6,7 @@ Upstream: https://github.com/Windows81/Roblox-FFlag-Dumper
 
 Upstream license SPDX: MIT
 
-Last mirrored: 2026-11-22T13:07:42Z
+Last mirrored: 2026-11-29T13:59:31Z
 Upstream SHA: 551753ae00c87f67e1513cc49af2083d815e948a
 Default branch: main
 
