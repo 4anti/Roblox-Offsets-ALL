@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-01T02:07:49Z",
-  "flag_count": 15273,
-  "roblox_version": "version-2c6fd5e09aaf4cfa",
+  "fetched_at": "2026-12-02T02:35:22Z",
+  "flag_count": 15261,
+  "roblox_version": "version-a6be0dc9d0dd480e",
   "sanity_passed": true,
   "source_url": "https://dev.imtheo.lol/Offsets/FFlags.hpp",
   "verification_reason": "matches_imtheo",
   "verification_report": {
-    "folder_version": "version-2c6fd5e09aaf4cfa",
-    "imtheo_version": "version-2c6fd5e09aaf4cfa",
-    "intersection_size": 15270,
+    "folder_version": "version-a6be0dc9d0dd480e",
+    "imtheo_version": "version-a6be0dc9d0dd480e",
+    "intersection_size": 15258,
     "mismatched_struct_offsets": null,
     "rva_mismatch_rate": 0.0,
     "samples": null

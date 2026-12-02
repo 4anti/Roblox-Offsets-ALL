@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T02:07:49Z",
+  "fetched_at": "2026-12-02T02:35:22Z",
   "flag_count": 15119,
   "roblox_version": null,
   "sanity_passed": true,
@@ -7,12 +7,12 @@
   "verification_reason": "struct_offset_mismatch",
   "verification_report": {
     "folder_version": null,
-    "imtheo_version": "version-2c6fd5e09aaf4cfa",
+    "imtheo_version": "version-a6be0dc9d0dd480e",
     "intersection_size": null,
     "mismatched_struct_offsets": {
       "Pointer": {
         "folder": "0x8e1b0d0",
-        "imtheo": "0x84e2bf8"
+        "imtheo": "0x86780e8"
       }
     },
     "rva_mismatch_rate": null,
