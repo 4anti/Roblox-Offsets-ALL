@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-08T02:01:36Z",
-  "flag_count": 15261,
-  "roblox_version": "version-a6be0dc9d0dd480e",
-  "sanity_passed": true,
+  "fetched_at": "2026-12-08T18:30:15Z",
+  "flag_count": 0,
+  "roblox_version": null,
+  "sanity_passed": false,
   "source_url": "https://offsets.imtheo.lol/FFlags.hpp",
   "verification_reason": "source_of_truth",
   "verification_report": {
