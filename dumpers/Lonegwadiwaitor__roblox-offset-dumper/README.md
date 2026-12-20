@@ -6,7 +6,7 @@ C++ offset dumper originally built for SirMeme Hub
 
 Upstream license SPDX: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/licenses/licenses#get-the-license-for-a-repository","status":"404"}NOASSERTION
 
-Last mirrored: 2026-12-13T19:45:53Z
+Last mirrored: 2026-12-20T10:38:12Z
 Upstream SHA: 296714609c9eee5bfbb5c72a38270542455c0f40
 Default branch: main
 
